@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "app": "MYCUT",
+  "description": "Starter LUT collection; .cube 3D LUTs, 17-point grid.",
+  "luts": [
+    {
+      "id": "cinematic-teal",
+      "name": "Cinematic Teal",
+      "category": "Cinematic",
+      "description": "Teal shadows with warm highlights",
+      "file": "luts/cinematic-teal.cube",
+      "thumbnail": "thumbnails/cinematic-teal.jpg",
+      "format": "cube",
+      "size": 132735,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "warm-film",
+      "name": "Warm Film",
+      "category": "Film",
+      "description": "Warm, slightly contrasty film look",
+      "file": "luts/warm-film.cube",
+      "thumbnail": "thumbnails/warm-film.jpg",
+      "format": "cube",
+      "size": 132730,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "vintage-fade",
+      "name": "Vintage Fade",
+      "category": "Vintage",
+      "description": "Soft faded vintage appearance",
+      "file": "luts/vintage-fade.cube",
+      "thumbnail": "thumbnails/vintage-fade.jpg",
+      "format": "cube",
+      "size": 132733,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "moody-blue",
+      "name": "Moody Blue",
+      "category": "Cinematic",
+      "description": "Cool blue shadows and deeper contrast",
+      "file": "luts/moody-blue.cube",
+      "thumbnail": "thumbnails/moody-blue.jpg",
+      "format": "cube",
+      "size": 132731,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "category": "Travel",
+      "description": "Warm golden highlights",
+      "file": "luts/golden-hour.cube",
+      "thumbnail": "thumbnails/golden-hour.jpg",
+      "format": "cube",
+      "size": 132732,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "soft-portrait",
+      "name": "Soft Portrait",
+      "category": "Portrait",
+      "description": "Gentle contrast for people and skin tones",
+      "file": "luts/soft-portrait.cube",
+      "thumbnail": "thumbnails/soft-portrait.jpg",
+      "format": "cube",
+      "size": 132734,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "forest-green",
+      "name": "Forest Green",
+      "category": "Nature",
+      "description": "Rich natural greens",
+      "file": "luts/forest-green.cube",
+      "thumbnail": "thumbnails/forest-green.jpg",
+      "format": "cube",
+      "size": 132733,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "clean-pop",
+      "name": "Clean Pop",
+      "category": "Creative",
+      "description": "Crisp contrast with a little extra colour",
+      "file": "luts/clean-pop.cube",
+      "thumbnail": "thumbnails/clean-pop.jpg",
+      "format": "cube",
+      "size": 132730,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "matte-black",
+      "name": "Matte Black",
+      "category": "Cinematic",
+      "description": "Lifted blacks with a matte finish",
+      "file": "luts/matte-black.cube",
+      "thumbnail": "thumbnails/matte-black.jpg",
+      "format": "cube",
+      "size": 132732,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "arctic-cool",
+      "name": "Arctic Cool",
+      "category": "Creative",
+      "description": "Cool clean blue-white tone",
+      "file": "luts/arctic-cool.cube",
+      "thumbnail": "thumbnails/arctic-cool.jpg",
+      "format": "cube",
+      "size": 132732,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "category": "Portrait",
+      "description": "Subtle rosy warmth",
+      "file": "luts/rose-gold.cube",
+      "thumbnail": "thumbnails/rose-gold.jpg",
+      "format": "cube",
+      "size": 132730,
+      "gridSize": 17,
+      "isFree": true
+    },
+    {
+      "id": "bandw-classic",
+      "name": "B&W Classic",
+      "category": "Black & White",
+      "description": "Classic monochrome contrast",
+      "file": "luts/bandw-classic.cube",
+      "thumbnail": "thumbnails/bandw-classic.jpg",
+      "format": "cube",
+      "size": 132732,
+      "gridSize": 17,
+      "isFree": true
+    }
+  ]
+}
