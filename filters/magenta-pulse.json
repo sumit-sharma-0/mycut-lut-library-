@@ -1,0 +1,8 @@
+{
+  "id": "magenta-pulse",
+  "version": "1.0.0",
+  "type": "lut3d",
+  "intensity": 85,
+  "blend": "normal",
+  "order": "after-colour-grade-before-vignette"
+}

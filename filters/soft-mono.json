@@ -1,0 +1,8 @@
+{
+  "id": "soft-mono",
+  "version": "1.0.0",
+  "type": "lut3d",
+  "intensity": 100,
+  "blend": "normal",
+  "order": "after-colour-grade-before-vignette"
+}
