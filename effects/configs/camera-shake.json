@@ -1,0 +1,9 @@
+{
+  "id": "camera-shake",
+  "kind": "shake",
+  "intensity": 60,
+  "version": "1.0.0",
+  "params": {
+    "strength": 60
+  }
+}

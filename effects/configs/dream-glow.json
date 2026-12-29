@@ -1,0 +1,9 @@
+{
+  "id": "dream-glow",
+  "kind": "glow",
+  "intensity": 70,
+  "version": "1.0.0",
+  "params": {
+    "strength": 70
+  }
+}

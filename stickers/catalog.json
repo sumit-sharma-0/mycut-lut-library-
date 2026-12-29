@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "name": "MyCut Stickers Store",
+  "items": [
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "category": "Fun",
+      "version": "1.0.0",
+      "description": "Rocket sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 459,
+      "thumbnailUrl": "files/rocket.svg",
+      "assetUrl": "files/rocket.svg"
+    },
+    {
+      "id": "crown",
+      "name": "Sunehra Crown",
+      "category": "Royal",
+      "version": "1.0.0",
+      "description": "Sunehra Crown sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 552,
+      "thumbnailUrl": "files/crown.svg",
+      "assetUrl": "files/crown.svg"
+    },
+    {
+      "id": "lightning",
+      "name": "Bijli Bolt",
+      "category": "Energy",
+      "version": "1.0.0",
+      "description": "Bijli Bolt sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 188,
+      "thumbnailUrl": "files/lightning.svg",
+      "assetUrl": "files/lightning.svg"
+    },
+    {
+      "id": "heart-arrow",
+      "name": "Dil + Teer",
+      "category": "Love",
+      "version": "1.0.0",
+      "description": "Dil + Teer sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 379,
+      "thumbnailUrl": "files/heart-arrow.svg",
+      "assetUrl": "files/heart-arrow.svg"
+    },
+    {
+      "id": "flower",
+      "name": "Gulabi Phool",
+      "category": "Nature",
+      "version": "1.0.0",
+      "description": "Gulabi Phool sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 805,
+      "thumbnailUrl": "files/flower.svg",
+      "assetUrl": "files/flower.svg"
+    },
+    {
+      "id": "music-note",
+      "name": "Music Note",
+      "category": "Music",
+      "version": "1.0.0",
+      "description": "Music Note sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 400,
+      "thumbnailUrl": "files/music-note.svg",
+      "assetUrl": "files/music-note.svg"
+    },
+    {
+      "id": "sun-smiley",
+      "name": "Suraj Smile",
+      "category": "Fun",
+      "version": "1.0.0",
+      "description": "Suraj Smile sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 607,
+      "thumbnailUrl": "files/sun-smiley.svg",
+      "assetUrl": "files/sun-smiley.svg"
+    },
+    {
+      "id": "star-badge",
+      "name": "Star Badge",
+      "category": "Royal",
+      "version": "1.0.0",
+      "description": "Star Badge sticker — tap karke preview par lagao, drag karke jagah badlo.",
+      "sizeBytes": 411,
+      "thumbnailUrl": "files/star-badge.svg",
+      "assetUrl": "files/star-badge.svg"
+    }
+  ]
+}

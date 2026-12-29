@@ -1,0 +1,9 @@
+{
+  "id": "film-grain-pro",
+  "kind": "grain",
+  "intensity": 80,
+  "version": "1.0.0",
+  "params": {
+    "strength": 80
+  }
+}

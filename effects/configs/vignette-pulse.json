@@ -1,0 +1,9 @@
+{
+  "id": "vignette-pulse",
+  "kind": "vignette-pulse",
+  "intensity": 65,
+  "version": "1.0.0",
+  "params": {
+    "strength": 65
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "name": "MyCut Effects Store",
+  "items": [
+    {
+      "id": "film-grain-pro",
+      "name": "Film Grain Pro",
+      "category": "Film",
+      "version": "1.0.0",
+      "description": "Asli film jaise daane — purani reel wali feel.",
+      "sizeBytes": 126,
+      "thumbnailUrl": "thumbs/film-grain-pro.svg",
+      "assetUrl": "configs/film-grain-pro.json",
+      "kind": "grain",
+      "intensity": 80
+    },
+    {
+      "id": "dream-glow",
+      "name": "Dream Glow",
+      "category": "Glow",
+      "version": "1.0.0",
+      "description": "Ujle hisso par naram chamak, sapne jaisa soft look.",
+      "sizeBytes": 121,
+      "thumbnailUrl": "thumbs/dream-glow.svg",
+      "assetUrl": "configs/dream-glow.json",
+      "kind": "glow",
+      "intensity": 70
+    },
+    {
+      "id": "camera-shake",
+      "name": "Camera Shake",
+      "category": "Motion",
+      "version": "1.0.0",
+      "description": "Haath se pakdi camera jaisa hilna — energy wala shot.",
+      "sizeBytes": 124,
+      "thumbnailUrl": "thumbs/camera-shake.svg",
+      "assetUrl": "configs/camera-shake.json",
+      "kind": "shake",
+      "intensity": 60
+    },
+    {
+      "id": "glitch-rgb",
+      "name": "Glitch RGB Split",
+      "category": "Glitch",
+      "version": "1.0.0",
+      "description": "Rang alag-alag khisakte hain, digital glitch look.",
+      "sizeBytes": 123,
+      "thumbnailUrl": "thumbs/glitch-rgb.svg",
+      "assetUrl": "configs/glitch-rgb.json",
+      "kind": "glitch",
+      "intensity": 75
+    },
+    {
+      "id": "light-leak",
+      "name": "Light Leak",
+      "category": "Film",
+      "version": "1.0.0",
+      "description": "Kinare se aati garam roshni ki leher, vintage feel.",
+      "sizeBytes": 121,
+      "thumbnailUrl": "thumbs/light-leak.svg",
+      "assetUrl": "configs/light-leak.json",
+      "kind": "leak",
+      "intensity": 70
+    },
+    {
+      "id": "vignette-pulse",
+      "name": "Vignette Pulse",
+      "category": "Mood",
+      "version": "1.0.0",
+      "description": "Kinare saans ki tarah kaale-ujle hote hain.",
+      "sizeBytes": 135,
+      "thumbnailUrl": "thumbs/vignette-pulse.svg",
+      "assetUrl": "configs/vignette-pulse.json",
+      "kind": "vignette-pulse",
+      "intensity": 65
+    }
+  ]
+}

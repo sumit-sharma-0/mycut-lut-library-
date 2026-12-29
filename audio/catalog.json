@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "name": "MyCut Music Store",
+  "items": [
+    {
+      "id": "desi-dhol-loop",
+      "name": "Desi Dhol Loop",
+      "category": "Desi Beat",
+      "version": "1.0.0",
+      "description": "112 BPM ka original loop (9 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 138824,
+      "thumbnailUrl": "thumbs/desi-dhol-loop.svg",
+      "assetUrl": "files/desi-dhol-loop.b64",
+      "bpm": 112,
+      "durationSec": 8.6,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    },
+    {
+      "id": "chill-piano-loop",
+      "name": "Chill Piano Loop",
+      "category": "Chill",
+      "version": "1.0.0",
+      "description": "76 BPM ka original loop (13 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 203608,
+      "thumbnailUrl": "thumbs/chill-piano-loop.svg",
+      "assetUrl": "files/chill-piano-loop.b64",
+      "bpm": 76,
+      "durationSec": 12.6,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    },
+    {
+      "id": "edm-drop-loop",
+      "name": "EDM Drop Loop",
+      "category": "EDM",
+      "version": "1.0.0",
+      "description": "128 BPM ka original loop (8 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 121688,
+      "thumbnailUrl": "thumbs/edm-drop-loop.svg",
+      "assetUrl": "files/edm-drop-loop.b64",
+      "bpm": 128,
+      "durationSec": 7.5,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    },
+    {
+      "id": "lofi-chill-loop",
+      "name": "LoFi Chill Loop",
+      "category": "LoFi",
+      "version": "1.0.0",
+      "description": "82 BPM ka original loop (12 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 188980,
+      "thumbnailUrl": "thumbs/lofi-chill-loop.svg",
+      "assetUrl": "files/lofi-chill-loop.b64",
+      "bpm": 82,
+      "durationSec": 11.7,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    },
+    {
+      "id": "cinematic-strings",
+      "name": "Cinematic Strings",
+      "category": "Cinematic",
+      "version": "1.0.0",
+      "description": "70 BPM ka original loop (14 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 220744,
+      "thumbnailUrl": "thumbs/cinematic-strings.svg",
+      "assetUrl": "files/cinematic-strings.b64",
+      "bpm": 70,
+      "durationSec": 13.7,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    },
+    {
+      "id": "happy-ukulele",
+      "name": "Happy Ukulele Loop",
+      "category": "Happy",
+      "version": "1.0.0",
+      "description": "104 BPM ka original loop (9 second) — preview suno, phir video par lagao. Beat Sync ispar chalega.",
+      "sizeBytes": 149272,
+      "thumbnailUrl": "thumbs/happy-ukulele.svg",
+      "assetUrl": "files/happy-ukulele.b64",
+      "bpm": 104,
+      "durationSec": 9.2,
+      "assetEncoding": "base64",
+      "assetMime": "audio/mpeg"
+    }
+  ]
+}

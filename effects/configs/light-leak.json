@@ -1,0 +1,9 @@
+{
+  "id": "light-leak",
+  "kind": "leak",
+  "intensity": 70,
+  "version": "1.0.0",
+  "params": {
+    "strength": 70
+  }
+}
